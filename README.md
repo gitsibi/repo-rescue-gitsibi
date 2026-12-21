@@ -1,5 +1,15 @@
-# project
+# Campus Notice Board
 
-my project
+A Node.js project for managing campus notices.
 
-run it with python app.py
+## Prerequisites
+
+- Node.js
+- npm
+
+## Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/gitsibi/repo-rescue-gitsibi.git
